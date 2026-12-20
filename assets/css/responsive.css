@@ -1,0 +1,330 @@
+/* ==========================================================================
+   PRIME DIPLOMATS - responsive.css
+   Loaded after style.css. Only overrides what must change below desktop.
+   ========================================================================== */
+
+/* ---------- Large screens (wide monitors) ---------- */
+@media (min-width: 1600px) {
+  .hero__title { font-size: 68px; }
+}
+
+/* ---------- 1280px and below ---------- */
+@media (max-width: 1280px) {
+  .main-nav, .main-nav__list { gap: 22px; }
+  .section__title { font-size: 36px; }
+}
+
+/* ---------- 1024px and below (small laptops, tablets landscape) ---------- */
+@media (max-width: 1024px) {
+  :root { --header-h: 76px; }
+
+  .brand__logo { width: 54px; height: 54px; }
+  .brand__name { font-size: 20px; }
+
+
+/* PREMIUM RESPONSIVE HEADER */
+.nav-toggle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    padding: 10px;
+    border: 1px solid rgba(23, 94, 157, .12);
+    border-radius: 12px;
+    background: #f5f9fd;
+    cursor: pointer;
+    transition: background .3s ease, border-color .3s ease;
+}
+
+.nav-toggle:hover {
+    background: #eaf4fd;
+    border-color: rgba(23, 94, 157, .3);
+}
+
+.nav-toggle__bar {
+    width: 21px;
+    height: 2px;
+    margin: 3px 0;
+    border-radius: 5px;
+    background: #174f87;
+    transition: transform .3s ease, opacity .25s ease;
+}
+
+/* Mobile navigation panel */
+.main-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    padding: 20px 28px 24px;
+    background: #ffffff;
+    border-top: 1px solid #e8eef5;
+    box-shadow: 0 18px 35px rgba(11, 42, 91, .13);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-10px);
+
+    transition:
+        opacity .28s ease,
+        transform .28s ease,
+        visibility .28s ease;
+}
+
+.main-nav.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.main-nav__list {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    list-style: none;
+}
+
+.main-nav__list li {
+    width: 100%;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 14px 2px;
+    color: #203c5d;
+    font-size: 15px;
+    font-weight: 600;
+    border-bottom: 1px solid #edf1f6;
+}
+
+.nav-link:hover,
+.nav-link.is-active {
+    color: #2478c4;
+}
+
+.nav-link::after {
+    display: none;
+}
+
+.nav-cta {
+    align-self: flex-start;
+    margin-top: 5px;
+}
+
+/* Hamburger to close animation */
+.nav-toggle.is-open .nav-toggle__bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.nav-toggle.is-open .nav-toggle__bar:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle.is-open .nav-toggle__bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+
+  .card-grid { gap: 20px; }
+  .card { padding: 22px; }
+  .about__grid { gap: 32px; }
+  .featured__body { padding: 28px; }
+  .featured__title { font-size: 24px; }
+}
+
+/* ---------- 768px and below (tablets portrait) ---------- */
+@media (max-width: 768px) {
+  .topbar__inner { flex-direction: column; justify-content: center; gap: 2px; padding-top: 6px; padding-bottom: 6px; text-align: center; }
+
+  .hero { min-height: 520px; padding: 56px 0; }
+  .hero__text { font-size: 16px; }
+
+  .stats__grid { grid-template-columns: repeat(2, 1fr); row-gap: 28px; }
+  .stat__number { font-size: 34px; }
+
+  .section { padding: 48px 0; }
+  .section__title { font-size: 30px; margin-bottom: 22px; }
+  .section__title--spaced { margin-top: 44px; }
+
+  .card-grid { grid-template-columns: 1fr; }
+  .about__grid { grid-template-columns: 1fr; }
+  .about__figure { order: -1; }
+
+  .featured { grid-template-columns: 1fr; }
+  .featured__media { min-height: 0; aspect-ratio: 4 / 3; }
+
+  .gallery { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
+
+/* ---------- 430px and below (large phones) ---------- */
+@media (max-width: 430px) {
+  .container { padding: 0 16px; }
+
+  .brand { gap: 10px; }
+  .brand__logo { width: 46px; height: 46px; }
+  .brand__name { font-size: 16px; letter-spacing: 0.05em; }
+  .brand__tag { font-size: 8px; letter-spacing: 0.12em; }
+
+  .main-nav { padding: 16px; }
+
+  .hero { min-height: 480px; padding: 44px 0; }
+  .hero__title { font-size: 36px; }
+  .hero__actions .btn { flex: 1 1 auto; }
+  .badge--hero { font-size: 11px; }
+
+  .marquee__item { font-size: 13px; }
+
+  .section__title { font-size: 26px; }
+  .featured__body { padding: 22px 18px; }
+  .featured__title { font-size: 21px; }
+  .featured__list { padding-left: 28px; }
+  .upcoming__item { padding: 20px; }
+
+  .gallery { grid-template-columns: 1fr; }
+
+  .whatsapp { right: 12px; bottom: 12px; padding: 9px 14px; font-size: 13px; }
+
+  .modal { padding: 12px 8px; }
+  .modal__panel { padding: 22px 16px; }
+  .modal__title { font-size: 24px; }
+}
+
+/* ---------- 360px and below (small phones) ---------- */
+@media (max-width: 360px) {
+  .brand__tag { display: none; }
+  .hero__title { font-size: 32px; }
+  .stat__number { font-size: 30px; }
+  .stat__label { font-size: 14px; }
+}
+/* HEADER RESPONSIVE FINISHING */
+@media (max-width: 768px) {
+    .header__inner {
+        min-height: 72px;
+        gap: 12px;
+    }
+
+    .topbar__inner {
+        flex-direction: column;
+        justify-content: center;
+        gap: 4px;
+        padding: 7px 0;
+        text-align: center;
+    }
+
+    .topbar__contact {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px 12px;
+    }
+}
+
+@media (max-width: 430px) {
+    .header__inner {
+        min-height: 68px;
+    }
+
+    .brand__logo {
+        width: 46px;
+        height: 46px;
+    }
+
+    .nav-toggle {
+        width: 42px;
+        height: 42px;
+    }
+
+    .main-nav {
+        padding: 16px 20px 22px;
+    }
+
+    .main-nav .nav-cta {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* =========================================
+   PRIME DIPLOMATS — EXPANDING MOBILE MENU
+   ========================================= */
+
+@media (max-width: 1024px) {
+
+    .main-nav {
+        overflow: hidden;
+        isolation: isolate;
+        border: 0;
+        border-radius: 0 0 16px 16px;
+        box-shadow: 0 16px 32px rgba(11,42,91,.12);
+        background: #fff;
+    }
+
+    .mobile-menu-outline {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        pointer-events: none;
+        overflow: visible;
+    }
+
+    .mobile-menu-outline__path {
+        fill: none;
+        stroke: #2878c4;
+        stroke-width: 1.5;
+        stroke-dasharray: 1200;
+        stroke-dashoffset: 1200;
+        transition: stroke-dashoffset .65s cubic-bezier(.4,0,.2,1);
+    }
+
+    .main-nav.is-open .mobile-menu-outline__path {
+        stroke-dashoffset: 0;
+    }
+
+    .main-nav__list li {
+        opacity: 0;
+        transform: translateY(9px);
+        transition: opacity .3s ease, transform .3s ease;
+    }
+
+    .main-nav.is-open .main-nav__list li {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .main-nav.is-open .main-nav__list li:nth-child(1) { transition-delay: .18s; }
+    .main-nav.is-open .main-nav__list li:nth-child(2) { transition-delay: .24s; }
+    .main-nav.is-open .main-nav__list li:nth-child(3) { transition-delay: .30s; }
+    .main-nav.is-open .main-nav__list li:nth-child(4) { transition-delay: .36s; }
+    .main-nav.is-open .main-nav__list li:nth-child(5) { transition-delay: .42s; }
+
+    .main-nav .nav-cta {
+        opacity: 0;
+        transform: translateY(8px);
+        transition: opacity .3s ease .45s, transform .3s ease .45s;
+    }
+
+    .main-nav.is-open .nav-cta {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mobile-menu-outline__path,
+    .main-nav__list li,
+    .main-nav .nav-cta {
+        transition: none !important;
+    }
+}

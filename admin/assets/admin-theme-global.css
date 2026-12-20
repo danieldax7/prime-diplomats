@@ -1,0 +1,58 @@
+/* PRIME DIPLOMATS — GLOBAL ADMIN DARK THEME */
+html[data-admin-theme="dark"], body[data-admin-theme="dark"], body.pd-theme-dark{
+    color-scheme:dark;
+    background:#0e1929!important;
+    color:#dce6f4!important;
+}
+body.pd-theme-dark .admin-shell,
+body.pd-theme-dark .admin-main,
+body.pd-theme-dark .admin-content,
+body.pd-theme-dark main{background:#0e1929!important;color:#dce6f4!important}
+body.pd-theme-dark .admin-sidebar,
+body.pd-theme-dark .admin-topbar,
+body.pd-theme-dark .pd-menu,
+body.pd-theme-dark .nf-head,
+body.pd-theme-dark .pf-panel{background:#142238!important;border-color:#2b3d56!important;color:#e5edf8!important}
+body.pd-theme-dark .admin-sidebar *,
+body.pd-theme-dark .admin-topbar *,
+body.pd-theme-dark .pd-menu *,
+body.pd-theme-dark .admin-main{border-color:#2b3d56}
+body.pd-theme-dark .admin-sidebar a,
+body.pd-theme-dark .topbar-title,
+body.pd-theme-dark .pf-toggle,
+body.pd-theme-dark .pf-head strong,
+body.pd-theme-dark .pf-details dd{color:#dce6f4!important}
+body.pd-theme-dark .admin-sidebar a:hover,
+body.pd-theme-dark .admin-sidebar a.is-active{background:#203c5d!important;color:#8fc2ff!important}
+body.pd-theme-dark .admin-main .card,
+body.pd-theme-dark .admin-main .dash-card,
+body.pd-theme-dark .admin-main .dash-kpi,
+body.pd-theme-dark .admin-main .table-card,
+body.pd-theme-dark .admin-main .content-card,
+body.pd-theme-dark .admin-main .panel,
+body.pd-theme-dark .admin-main .stat-card,
+body.pd-theme-dark .admin-main .chart-card{
+    background:#17263b!important;border-color:#2a3b54!important;color:#dce6f4!important;
+}
+body.pd-theme-dark .admin-main h1,
+body.pd-theme-dark .admin-main h2,
+body.pd-theme-dark .admin-main h3,
+body.pd-theme-dark .admin-main h4,
+body.pd-theme-dark .admin-main strong{color:#e5edf8}
+body.pd-theme-dark .admin-main p,
+body.pd-theme-dark .admin-main small,
+body.pd-theme-dark .admin-main .muted{color:#a8b7ca}
+body.pd-theme-dark .admin-main input,
+body.pd-theme-dark .admin-main select,
+body.pd-theme-dark .admin-main textarea{
+    background:#101e31!important;color:#e5edf8!important;border-color:#354963!important;
+}
+body.pd-theme-dark .admin-main table,
+body.pd-theme-dark .admin-main th,
+body.pd-theme-dark .admin-main td{color:#dce6f4!important;border-color:#30425b!important}
+body.pd-theme-dark .admin-main tbody tr:hover{background:#1b3450!important}
+body.pd-theme-dark .pf-status{background:#164b3c!important;color:#9be3c3!important}
+body.pd-theme-dark .nf-item.is-unread{background:#1b3450!important}
+body.pd-theme-dark .nf-head{color:#e5edf8!important}
+body.pd-theme-dark .pd-menu{box-shadow:0 18px 50px #0006!important}
+@media(prefers-reduced-motion:reduce){body.pd-theme-dark *{transition:none!important}}
